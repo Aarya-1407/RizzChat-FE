@@ -70,10 +70,15 @@ function Home(){
           <button onClick={()=>nav("/photos")} style={{ backgroundColor: "#007bff" }}>
             Snaps
           </button>
+          
+          <button onClick={()=>nav("/stories")} style={{ backgroundColor: "#ff9800" }}>
+            Stories
+          </button>
 
           <button onClick={()=>signOut(auth).then(()=>nav("/login"))} style={{ backgroundColor: "#dc3545" }}>
             Logout
           </button>
+          
         </div>
 
         <div className="chat-box">

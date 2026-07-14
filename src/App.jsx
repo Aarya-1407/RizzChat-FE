@@ -10,6 +10,7 @@ import ForgotPassword from './pages/ForgotPassword'
 import ChangePassword from './pages/ChangePassword'
 import Profile from './pages/Profile'
 import Photos from './pages/Photos'
+import Stories from './pages/Stories'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -25,6 +26,7 @@ function App() {
         <Route path='/forgot' element={<ForgotPassword/>}/>
         <Route path='/profile' element={<Profile/>}/>
         <Route path='/photos' element={<Photos/>}/>
+        <Route path='/stories' element={<Stories/>}/>
       </Routes>
       </BrowserRouter>
     </>
